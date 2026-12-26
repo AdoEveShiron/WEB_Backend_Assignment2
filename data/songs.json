@@ -1,0 +1,56 @@
+[
+  {
+    "id": "8874c438-8840-43e0-9fb5-d9bf774bde10",
+    "title": "Get Lucky",
+    "artist": "Daft Punk",
+    "genre": "Electronic",
+    "durationSec": 369,
+    "createdAt": "2026-12-01T09:00:00.000Z",
+    "updatedAt": "2026-12-01T09:00:00.000Z"
+  },
+  {
+    "id": "2dcc9027-9071-4ed6-bbb6-439a29777c93",
+    "title": "Bohemian Rhapsody",
+    "artist": "Queen",
+    "genre": "Rock",
+    "durationSec": 354,
+    "createdAt": "2026-12-02T09:00:00.000Z",
+    "updatedAt": "2026-12-02T09:00:00.000Z"
+  },
+  {
+    "id": "040d7f02-2b20-4f9b-b0c8-de7ab2863609",
+    "title": "Rolling in the Deep",
+    "artist": "Adele",
+    "genre": "Pop",
+    "durationSec": 228,
+    "createdAt": "2026-12-03T09:00:00.000Z",
+    "updatedAt": "2026-12-03T09:00:00.000Z"
+  },
+  {
+    "id": "a9cf7028-a57d-485f-b1f5-6dad551e03a1",
+    "title": "One More Time",
+    "artist": "Daft Punk",
+    "genre": "Electronic",
+    "durationSec": 320,
+    "createdAt": "2026-12-04T09:00:00.000Z",
+    "updatedAt": "2026-12-04T09:00:00.000Z"
+  },
+  {
+    "id": "544eec44-7ba1-44d1-94a2-c4cfde0d1e11",
+    "title": "bad guy",
+    "artist": "Billie Eilish",
+    "genre": "Pop",
+    "durationSec": 194,
+    "createdAt": "2026-12-05T09:00:00.000Z",
+    "updatedAt": "2026-12-05T09:00:00.000Z"
+  },
+  {
+    "id": "1593ba38-0d15-4d3e-b1b0-28b2b1ac8e8d",
+    "title": "Smells Like Teen Spirit",
+    "artist": "Nirvana",
+    "genre": "Grunge",
+    "durationSec": 301,
+    "createdAt": "2026-12-06T09:00:00.000Z",
+    "updatedAt": "2026-12-06T09:00:00.000Z"
+  }
+]
